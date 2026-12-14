@@ -1,0 +1,11 @@
+{
+  "dependencies": {
+    "phaser": "3.90.0",
+    "typescript": "5.9.3",
+    "vite": "7.3.1"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit --strict --skipLibCheck --moduleResolution bundler --module esnext --target es2022 main.ts && vite build"
+  }
+}
